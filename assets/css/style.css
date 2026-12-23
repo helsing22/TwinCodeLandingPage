@@ -262,7 +262,7 @@ section {
 @media (min-width: 1920px) { .service-card > p { font-size: 1.05rem; } }
 .service-features { list-style: none; display: flex; flex-direction: column; gap: 8px; }
 .service-features li { display: flex; align-items: center; gap: 8px; font-size: 0.85rem; color: var(--text-secondary); }
-.service-features li::before { content: '\\2713'; color: var(--accent-light); font-weight: 700; font-size: 0.8rem; }
+.service-features li::before { content: '✓'; color: var(--accent-light); font-weight: 700; font-size: 0.8rem; }
 @media (max-width: 400px) { .service-card { padding: 22px 18px; } }
 
 /* ===== WHY US ===== */
