@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página no encontrada — TwinCode</title>
+    <meta name="robots" content="noindex">
+    <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+    <style>
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            min-height: 100vh; display: flex; align-items: center; justify-content: center;
+            background: #0a0a0f; color: #f0f0f5; font-family: 'Inter', -apple-system, sans-serif;
+            text-align: center; padding: 24px; line-height: 1.6;
+        }
+        .card { max-width: 460px; }
+        .code {
+            font-size: clamp(4rem, 16vw, 7rem); font-weight: 900; letter-spacing: -0.03em; line-height: 1;
+            background: linear-gradient(135deg, #6c5ce7 0%, #a29bfe 50%, #74b9ff 100%);
+            -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+        }
+        h1 { font-size: 1.4rem; font-weight: 800; margin: 12px 0 8px; }
+        p { color: #8888a0; font-size: 0.95rem; margin-bottom: 28px; }
+        a.btn {
+            display: inline-flex; align-items: center; gap: 8px; padding: 13px 26px;
+            border-radius: 12px; text-decoration: none; font-weight: 600; font-size: 0.92rem; margin: 0 6px 10px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        a.primary { background: linear-gradient(135deg, #6c5ce7, #74b9ff); color: #fff; box-shadow: 0 4px 24px rgba(108, 92, 231, 0.3); }
+        a.ghost { border: 1px solid #2a2a3e; color: #f0f0f5; }
+        a.btn:hover { transform: translateY(-2px); }
+    </style>
+</head>
+<body>
+    <main class="card">
+        <div class="code">404</div>
+        <h1>Esta página no existe</h1>
+        <p>Parece que te perdiste en el código. No te preocupes, te llevamos de vuelta.</p>
+        <a class="btn primary" href="/">Volver al inicio</a>
+        <a class="btn ghost" href="https://wa.me/5356414536" target="_blank" rel="noopener">WhatsApp</a>
+    </main>
+</body>
+</html>
