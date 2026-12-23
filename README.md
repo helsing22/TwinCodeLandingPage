@@ -7,7 +7,7 @@ Sitio 100% estático: HTML + CSS + JavaScript vanilla, sin dependencias ni proce
 ## Estructura
 
 ```
-├── index.html            # Página principal (una sola sección por servicios, proceso, precios y contacto)
+├── index.html            # Página principal (9 secciones: Hero, Problema, Solución, Beneficios, Testimonios, Precios, FAQ, Contacto y Footer)
 ├── 404.html              # Página de error
 ├── assets/
 │   ├── css/style.css     # Estilos del sitio
